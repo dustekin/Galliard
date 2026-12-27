@@ -101,8 +101,8 @@ application bundle; it is unsigned and not notarized. A prototype Windows
 export started successfully in a headless smoke test; the macOS export has not
 been run on a Mac. The current Windows executable is approximately 102.4 MB
 and the macOS ZIP is approximately 62.3 MB, both above the 20 MB target.
-Export templates are a separate download. A source license and release
-workflow still need to be chosen before publishing.
+Export templates are a separate download. The release workflow is still being
+developed.
 
 Godot warns that embedding the Windows package can trigger antivirus false
 positives and prevents code signing. This prototype preset favors the requested
@@ -110,3 +110,9 @@ single executable; revisit that trade-off before distributing a release.
 
 The original design notes are preserved in `design\2026127 galliard game design notes v1.txt`.
 Future revisions should retain the numbering and attribution rules in the notes.
+
+## License
+
+The project code and artwork are available under the [MIT License](LICENSE).
+The game uses Godot Engine; its license and third-party notices are provided
+in [GODOT_COPYRIGHT.txt](GODOT_COPYRIGHT.txt).
