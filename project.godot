@@ -1,0 +1,24 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Galliard Bullet Storm Game"
+run/main_scene="res://game.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[autoload]
+GameSettings="*res://settings.gd"
+GameMods="*res://mods.gd"
+GameAudio="*res://game_audio.gd"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/size/window_width_override=960
+window/size/window_height_override=640
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

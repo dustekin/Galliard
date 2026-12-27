@@ -1,0 +1,54 @@
+
+---Written by Dustekin-- 20261227 10:15 pm
+
+1. Start coding project: "Galliard Bullet Storm Game"
+
+2. Coding project to be mainly handled by local models - see llama and qwen. Supervision by Copilot
+
+3. Create a github repository, public. 
+
+4. Create a local directory to handle repositories for this and other projects.
+
+5. Game design notes:
+
+	5.1. Human readable code with comments 
+
+	5.2. Game to be buildable on Windows and Mac and to execute on these systems, with a github downloadable single run (executable) application containing all code and assets that can run on Windows and a seperate application  for Mac. This run application should be small <20 mb if possible. 
+
+	5.3. All code to be open source and readable. The local engine can look up examples and code and inspiration and copilot can download apps and libraries to implement and to be accessed by llama and qwen. The local engine should look for best practices and best implementations in bullet storm type games under copilot supervision. 
+
+	5.4. UI, music and graphic assets to be easily switchable in the buildable code - including hand replacement of say music or graphics by replacing graphic and music files. The game settings should allow switching between user packages of graphics / music / ui contained in mod packs which would be folders place in the same folder as the executable, the executable scans for these folders on launch. 
+
+	5.5. Repository should be self contained as far as possible, without requiring an user to grab external libraries etc but if they are required then there should be an executable app (s) which will carry out the build process
+
+	5.6. Design notes for game:
+		5.6.1. the game is a full screen or windowed 'bullet storm' game with six levels of increasing difficulty and player stat / weapon upgrades like a RPG game
+		5.6.2. the game should have the possibility of adding a save option or leaving between levels should be in the code but not available on first implementation 
+		5.6.3. the game has swarms of enemies attack the player and after surviving for  2, 4, 6, 8, 10, 12 minutes, a larger boss appears to be defeated
+		5.6.4. the tone and graphics of the art to be vampire / werewolf inspired. these graphics need to generated. a simple music track in 8 bit style should loop. the code should provide for replacement of this track, adding a playlist or having the music be generated or become faster and more dynamic as a level progresses, or a boss appears
+		5.6.5. the player avatar is chosen at the beginning before levels with four choices:
+			5.6.5.1 Killer Kyle - a red furred male werewolf with rage powers including flame attacks 
+			5.6.5.2 Jealous Johnny - a black haired male werewolf with sonic attacks, with appropriate sound effects in the game
+			5.6.5.3 Serial Shanny - a blonde haired female werewolf with super sniper powers
+			5.6.5.4 Saintly Santiago - a white haired male werewolf which can raise ghosts and wraiths to attack enemies 
+
+		5.6.6. the avatars (graphics, names, powers), the upgrades and avatar progression should be easily modifiable in human readable code and settings in the buildable code and mod packs
+
+		5.6.7 A, W, S, D and the number pads move the character, mouse left attack, mouse right engages powers, mouse scroll or main number keys switch powers. shift keys engage limited running with a meter on running stamina. Stamina can increase. Game settings can change key assignment
+		
+		5.6.8 a settings screen can:
+			5.6.8.1. change window / full screen
+			5.6.8.2. set music and audio loudness seperately with mute
+			5.6.8.3. set mod choice if available, see 5.4. above
+		
+		5.6.9 the game code should allow for difficulty to be set at the same time as player avatar is chosen, but not implemented on first builds, difficulty should be easily moddable by humans with best practices from bullet storm games
+
+		5.6.10 a general concept behind the game is of a descent into the dreamworlds (analogies of Umbra/ Malpheas of Vampire/Werewolf game mystique). The bosses have their own bullet waves and patterns. Level 1 is a warm up. Level 2 has pursuing bullets. Level 3 has forming walls. Level 4 has curtain of bullets to weave through. Level 5 is mystical laser themed. Level 6 has multiple power mini bosses. Enemies are analogues of Wyrmish entities.  
+ 
+6. these notes are modifiable by human or AI with incremental version numbers start at v1, adding .01 every time incremented. A log of design notes should be included in the repository with v number in the file name
+
+7. modifications within the --Written by Dustekin-- part should be labeled by humans or AI appropriately with a date and time and author
+
+8. these are hierarchical design choices, as signified by numbers and subnumbers. AI workflows, queries and notes are not to be listed in these design notes but handled seperately
+
+--Written by Dustekin-- 
